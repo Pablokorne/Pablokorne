@@ -1,50 +1,64 @@
-# Павел Корнев — QA Engineer
+<p align="center">
+  <img src="https://github.com/Pablokorne/gif/blob/main/загруженное%20(1).gif?raw=true" width="1000"/>
+</p>
 
-QA Engineer с коммерческим опытом около 2,5 лет в FinTech и Legal Tech. Тестирую backend-сервисы, REST API и веб-приложения в микросервисной архитектуре. Ищу позицию в ручном тестировании backend и API; развиваюсь в автоматизации.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Pablokorne&color=0e75b6" />
+</p>
 
-## Опыт
+# Привет 👋, меня зовут Павел!
+### 👨‍💻Обо мне:  
+QA Engineer с опытом 2+ года в финтехе (web + REST API).  
+Фокус: бизнес-логика, API и проверка данных.  
+🔭 В поиске работы 🕵️
+### 💼 Коммерческий опыт  
+**Manual QA Engineer — Lime Credit Group (ООО «ФТС»)**  
+**Проект "РМЦ"** - система сопровождения судебного взыскания задолженностей  
+### Задачи:
+- Тестирование REST API (Postman, Swagger)  
+- Проверка бизнес-логики расчётов  
+- Проверка данных в БД (SQL: SELECT, JOIN)  
+- Функциональное и интеграционное тестирование  
+- Анализ требований (Confluence)  
+- Регистрация багов (Jira)
+### 🛠️ Технологии и инструменты  
 
-### QA Engineer (backend, API) — IT Smart Finance
-*Июнь — ноябрь 2026 · FinTech*
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=black"/>
+  <img src="https://img.shields.io/badge/MSSQL-CC2927?logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kibana-005571?logo=elastic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TestIT-6C47FF?logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TeamCity-000000?logo=teamcity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DevTools-444444?logo=googlechrome&logoColor=white"/>
+</p>
 
-Тестирование CRM-систем и микросервисов для сопровождения онлайн-займов и взыскания задолженности.
+### 🚀 В развитии  
 
-- Проверял требования в Confluence и сопоставлял их с кодом сервисов в GitLab, находил пробелы и противоречия до разработки.
-- Тестировал REST API в Postman и Swagger: контракты, обязательность и типы полей, валидацию, коды ответа и обработку ошибок.
-- Проверял полный жизненный цикл займа: выдачу, погашение, просрочку, передачу во взыскание и закрытие.
-- Поддерживал тест-планы, чек-листы и более 200 тест-кейсов в Zephyr Scale; определял затронутые сервисы и объём регресса.
-- Проверял данные в PostgreSQL через DBeaver, анализировал логи в OpenSearch и метрики в Grafana, оформлял дефекты в Jira.
-- Актуализировал более 40 smoke- и регрессионных тест-кейсов: сократил прогон примерно с 4 до 2 часов.
-- Настроил AI-ассистента Claude Code с интеграциями Jira, Confluence и GitLab для задач тестирования.
+- Осваиваю автоматизацию тестирования на Python  
+  - pytest (структура тестов, фикстуры)  
+  - API тестирование (requests)  
+  - UI автоматизация (Playwright
 
-**Стек:** Postman, Swagger, PostgreSQL, DBeaver, Jira, Confluence, Zephyr Scale, GitLab, OpenSearch, Grafana, RabbitMQ, Claude Code.
+![Python](https://img.shields.io/badge/Python-learning-blue)
+![QA](https://img.shields.io/badge/QA-Automation-green)
+  
+### 📂 Примеры работ
 
-### Manual QA Engineer — Lime Credit Group
-*Апрель 2024 — март 2026 · FinTech / Legal Tech*
+🔹 Postman коллекции: 
 
-Тестирование веб-приложения для специалистов по судебному взысканию задолженностей.
+---
 
-- Анализировал требования и бизнес-логику, готовил и поддерживал тест-кейсы, чек-листы, тест-планы и протоколы в TestIT.
-- Проводил smoke-, функциональное, интеграционное и регрессионное тестирование frontend и backend.
-- Проверял REST API в Postman и Swagger, данные — SQL-запросами в MS SQL Server.
-- Анализировал логи в Kibana и Sentry, сопровождал дефекты в Jira, участвовал в релизном процессе и проверял сборки в TeamCity и Jenkins.
-- Упорядочил тест-кейсы: время регрессионного прогона сократилось в среднем на 18%. Релизы выходили без критических дефектов на продакшене.
+<h3 align="center">📫 Контакты</h3>
+<p align="center">
+<a href="https://t.me/Kornev_Pablo"><img src="https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white"/></a> <a href="mailto:pashasegak@yandex.ru"><img src="https://img.shields.io/badge/Email-Yandex-red"/></a> <a href="https://novosibirsk.hh.ru/resume/45beeb21ff0ced93dd0039ed1f62657a643978"><img src="https://img.shields.io/badge/HeadHunter-FF0000"/></a> <a href="https://max.ru/u/f9LHodD0cOKbjUY0c0ixYKyvxuNufToBrYoc7easZXgfAiBUgxfffEYAq7w"><img src="https://img.shields.io/badge/MAX-8A2BE2?logoColor=white"/></a>
+</p>
 
-**Стек:** Postman, Swagger, MS SQL Server, Jira, Confluence, TestIT, Kibana, Sentry, Chrome DevTools, Figma, GitLab, TeamCity, Jenkins.
-
-## Навыки
-
-- **Тестирование:** функциональное, интеграционное, smoke, регрессионное, тестирование требований и REST API, тест-дизайн, анализ рисков и влияния изменений.
-- **Данные и диагностика:** SQL, PostgreSQL, MS SQL Server, DBeaver, OpenSearch, Kibana, Grafana, Sentry.
-- **Инструменты и процессы:** Postman, Swagger, Jira, Confluence, Zephyr Scale, TestIT, GitLab, Git, TeamCity, Jenkins, Agile, Kanban.
-- **Дополнительно:** Chrome DevTools, Figma, RabbitMQ, Linux, Bash, Python, Java.
-
-## Обучение
-
-- Автотестирование на Java — Academ IT School, 2025.
-- Тестирование ПО — Academ IT School, 2023–2024.
-- Высшее образование — Омский государственный технический университет.
-
-## Контакты
-
-[Telegram](https://t.me/Kornev_Pablo) · [Email](mailto:pashasegak@yandex.ru) · [Резюме на HeadHunter](https://novosibirsk.hh.ru/resume/45beeb21ff0ced93dd0039ed1f62657a643978)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=QA+Engineer;API+Testing;Automation+in+Progress&center=true&width=500&height=50&color=58A6FF">
+</p>
